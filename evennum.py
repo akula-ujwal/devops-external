@@ -1,4 +1,4 @@
-n = 15
+n = 20
 
 for i in range(n):
     if i % 2 == 0:
